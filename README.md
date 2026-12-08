@@ -1,4 +1,9 @@
 # Ferriprint
+<!-- ressl-badges -->
+[![CI](https://github.com/ressl/ferriprint/actions/workflows/ci.yml/badge.svg)](https://github.com/ressl/ferriprint/actions/workflows/ci.yml)
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
+![HTML](https://img.shields.io/badge/HTML-E34C26)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
 
 Ferriprint is a Rust driverless IPP frontend for an **existing native CUPS queue**.
 It validates standard numeric media dimensions/margins, quality, paper source,
