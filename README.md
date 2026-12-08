@@ -279,3 +279,11 @@ frontend verification technique.
   [contributing](CONTRIBUTING.md), [third-party notices](THIRD_PARTY_NOTICES.md).
 - Copyright (C)2026 Robert Ressl. GNU Affero General Public License, version3 only;
   see [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+---
+
+<!-- ressl-footer -->
+**Robert Ressl** · [ressl.ch](https://ressl.ch) · [@ressl](https://github.com/ressl)
+
+If this project is useful to you, consider supporting development: [Buy Me a Coffee](https://buymeacoffee.com/ressl).
+
