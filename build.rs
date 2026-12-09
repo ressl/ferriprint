@@ -64,6 +64,7 @@ fn main() -> io::Result<()> {
         "CHANGELOG.md",
         ".gitignore",
         ".gitlab-ci.yml",
+        "_config.yml",
     ] {
         let path = root.join(name);
         println!("cargo:rerun-if-changed={name}");
@@ -79,7 +80,8 @@ fn main() -> io::Result<()> {
         ("tests", &["rs", "ppd", "test", "pdf", "pem"][..]),
         ("examples", &["rs", "toml", "ppd"][..]),
         ("docs", &["md"][..]),
-        (".github/workflows", &["yml", "yaml"][..]),
+        (".github", &["yml", "yaml"][..]),
+        ("_layouts", &["html"][..]),
         ("scripts", &["sh", "rs", "py"][..]),
         ("install", &["service", "plist", "sh", "1", "html"][..]),
     ] {
