@@ -62,6 +62,7 @@ fn main() -> io::Result<()> {
         "CONTRIBUTING.md",
         "SECURITY.md",
         "CHANGELOG.md",
+        ".gitattributes",
         ".gitignore",
         ".gitlab-ci.yml",
         "_config.yml",

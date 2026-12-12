@@ -1,0 +1,3 @@
+# Keep the documentation layout and bundled license notices out of language statistics.
+_layouts/default.html linguist-documentation
+install/RUST-STDLIB-NOTICES.html linguist-documentation
