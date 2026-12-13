@@ -54,6 +54,8 @@ fn main() -> io::Result<()> {
         "Cargo.lock",
         "build.rs",
         "README.md",
+        "AGENTS.md",
+        "llms.txt",
         "LICENSE",
         "COPYING",
         "NOTICE",

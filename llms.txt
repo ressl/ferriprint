@@ -1,0 +1,15 @@
+# Ferriprint
+
+> A Rust IPP frontend that forwards print jobs to existing native CUPS queues on Linux.
+
+## Documentation
+
+- [README](https://raw.githubusercontent.com/ressl/ferriprint/public-development/README.md): What the project does and how to get started.
+- [Agent guide](https://raw.githubusercontent.com/ressl/ferriprint/public-development/AGENTS.md): Repository layout, constraints and verification steps.
+- [Installation](https://raw.githubusercontent.com/ressl/ferriprint/public-development/docs/release-and-installation.md): Prerequisites and package verification.
+- [Compatibility](https://raw.githubusercontent.com/ressl/ferriprint/public-development/docs/compatibility.md): Tested combinations and limits.
+- [Acceptance](https://raw.githubusercontent.com/ressl/ferriprint/public-development/docs/nonprinting-acceptance.md): Checks that do not submit a print job.
+- [Development](https://raw.githubusercontent.com/ressl/ferriprint/public-development/CONTRIBUTING.md): Build and test instructions.
+- [Accessibility](https://raw.githubusercontent.com/ressl/ferriprint/public-development/docs/ACCESSIBILITY.md): Current limitations and how to report a barrier.
+- [Security policy](https://raw.githubusercontent.com/ressl/ferriprint/public-development/SECURITY.md): How to report a concern privately.
+- [Licence](https://raw.githubusercontent.com/ressl/ferriprint/public-development/LICENSE): Licence text for this project.

@@ -1,35 +1,35 @@
 # Ferriprint
-<!-- ressl-badges -->
 [![CI](https://github.com/ressl/ferriprint/actions/workflows/ci.yml/badge.svg)](https://github.com/ressl/ferriprint/actions/workflows/ci.yml)
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
 ![Rust](https://img.shields.io/badge/Rust-DEA584)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
 
-Ferriprint is a Rust driverless IPP frontend for an **existing native CUPS queue**.
-It validates standard numeric media dimensions/margins, quality, paper source,
-material, color and sides against an operator-provided PPD and explicit native
-mappings, then forwards the document and resolved options over real IPP.
+Ferriprint lets an IPP client print through an **existing CUPS queue**.
+For example, a phone can submit a job to Ferriprint while the Linux print
+server uses its installed driver to render the document.
 
-It does not rasterize documents, reimplement vendor engines, install drivers,
-configure CUPS queues or bundle proprietary PPDs. Native CUPS and its independently
-installed driver remain the renderer. Ferriprint is AGPL-3.0-only and is not
-certified by Apple, a printer vendor or an IPP certification program.
+Start with a queue that already prints correctly through CUPS. Ferriprint
+checks the requested paper size, margins, quality, tray, media, colour and
+duplex settings against the printer description and explicit mappings.
+CUPS and the installed driver still render the job.
 
-**Current release: Ferriprint 0.3.0**, published on 2026-10-28 for native Linux
-amd64 and arm64 as tar archives and Debian packages. Its immutable source is
-`503a7b90bc38a5d8b6917788ff7e237b2e684216`; the
-[five-point implementation contract](docs/five-point-implementation.md) describes
-its managed accounts/catalogs and other additions. This is not hardware
-certification. Existing0.2 state requires the explicit stopped migration before
-running0.3; the immutable0.2 documentation remains historical.
+[Installation](#installation) · [Compatibility matrix](docs/compatibility.md) · [Checks without printing](docs/nonprinting-acceptance.md) · [Upgrade guide](docs/release-and-installation.md)
 
-The five additions are complete named recipes, browser account/password/printer
-rights, a persisted operational webhook outbox, browser onboarding of existing
-trusted CUPS queues, and native Linux amd64/arm64 distribution gates. Actual
-acceptance and missing physical-client/printer prerequisites belong in the
-[compatibility matrix](docs/compatibility.md), not an inferred support list.
+[Agent guide](https://github.com/ressl/ferriprint/blob/public-development/AGENTS.md) · [Documentation index](https://ressl.github.io/ferriprint/llms.txt)
 
-## The immutable0.2 baseline
+**Release 0.3.0** is available for Linux amd64 and arm64 as tar archives and
+Debian packages. It adds named recipes, user and printer permissions, a
+webhook outbox and browser setup for existing queues. See the
+[release contract](docs/five-point-implementation.md) and
+[source commit](https://github.com/ressl/ferriprint/commit/503a7b90bc38a5d8b6917788ff7e237b2e684216).
+
+**Upgrading from 0.2?** Stop Ferriprint and follow the migration steps below
+before starting 0.3. Keep the previous state until you have verified the new setup.
+
+Ferriprint is written in Rust, licensed under AGPL-3.0-only and distributed
+without proprietary drivers or PPDs. It has no certification from Apple,
+printer vendors or IPP certification programs.
+
+## What the 0.2 baseline covers
 
 The [six-point implementation plan](docs/six-point-implementation.md) was written
 before implementation and gives each point its own flow, security boundary,
@@ -105,7 +105,7 @@ TLS/password credentials stay outside this repository and all release assets.
 [`examples/ferriprint.toml`](examples/ferriprint.toml) is the protected startup
 configuration: listener/base URL, TLS/network/anonymous policy, private state,
 trusted CUPS servers and optional fixed notification transport. It contains
-**no** `access.users` or `[[printers]]` records in0.3.
+**no** `access.users` or `[[printers]]` records in 0.3.
 
 - `state_dir/access.toml`: private managed accounts, PHCs, enabled/role/printer
   grants, anonymous grants and permanently reserved usernames.
@@ -160,12 +160,12 @@ concurrent mutations, uploads and not-yet-dispatched jobs. Already dispatched
 upstream work is not falsely claimed canceled by suspending its owner.
 
 The managed access document is owner-only, service-writable private state, not a
-root-owned bootstrap user list or plaintext password file. The0.2 PHC descriptor/
+root-owned bootstrap user list or plaintext password file. The 0.2 PHC descriptor/
 effective-ACL checks remain mandatory for explicit credential import and optional
 private secret inputs. There is no credential-path exemption or permission
 broadening. See [security](SECURITY.md).
 
-For0.2 state, stop only Ferriprint after the active-job gate, preserve its identity
+For 0.2 state, stop only Ferriprint after the active-job gate, preserve its identity
 and state, then use the explicit import. A stopped systemd unit may no longer have
 its `/run/credentials` mount; provide a protected username-to-persistent-PHC path
 map through `--credential-sources` rather than guessing replacement paths:
@@ -181,7 +181,7 @@ it does not retain a second precedence layer. Offline administrator recovery is
 service-lock/private-state gate, not a browser backdoor.
 
 Optional `anonymous_trusted_lan` still requires explicit contained
-`anonymous_clients` and a stable `anonymous_owner`;0.3 additionally requires an
+`anonymous_clients` and a stable `anonymous_owner`; 0.3 additionally requires an
 explicit managed anonymous grant for the printer. This is one shared principal,
 not per-person isolation. Network admission is never an account/admin grant.
 
@@ -282,16 +282,15 @@ frontend verification technique.
 - Public development: <https://github.com/ressl/ferriprint> (`public-development`).
 - [Changelog](CHANGELOG.md), [security policy](SECURITY.md),
   [contributing](CONTRIBUTING.md), [third-party notices](THIRD_PARTY_NOTICES.md).
-- Copyright (C)2026 Robert Ressl. GNU Affero General Public License, version3 only;
+- Copyright (C) 2026 Robert Ressl. GNU Affero General Public License, version 3 only;
   see [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
 ---
 
-<!-- ressl-footer -->
-
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
-
 **Robert Ressl** · [ressl.ch](https://ressl.ch) · [@ressl](https://github.com/ressl)
 
-If this project is useful to you, consider supporting development: [Buy Me a Coffee](https://buymeacoffee.com/ressl).
+## Support the project
 
+If this helped you, [star the repository](https://github.com/ressl/ferriprint) to help others find it.
+You can also support ongoing work through [GitHub Sponsors](https://github.com/sponsors/ressl)
+or [Buy Me a Coffee](https://buymeacoffee.com/ressl). Both are optional.
