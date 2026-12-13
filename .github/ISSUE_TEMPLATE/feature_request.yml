@@ -1,0 +1,26 @@
+name: Feature request
+description: Suggest an improvement to printing, queue setup or the administration interface.
+body:
+- type: markdown
+  attributes:
+    value: This issue is public. English and German are welcome. Use fictional queue names. Omit print data, job titles, driver packages,
+      internal addresses and credentials. For a confidential report, follow the [security policy](https://github.com/ressl/ferriprint/security/policy).
+- type: textarea
+  id: goal
+  attributes:
+    label: What would you like to do?
+    description: What would you like to do with a printer, queue or administration task?
+  validations:
+    required: true
+- type: textarea
+  id: outcome
+  attributes:
+    label: What would a good result look like?
+    description: Describe the change you would notice in your workflow.
+  validations:
+    required: true
+- type: textarea
+  id: current
+  attributes:
+    label: How do you handle it today?
+    description: Describe any workaround or limitation.

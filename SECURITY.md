@@ -2,11 +2,12 @@
 
 ## Supported versions
 
-| Version | Support |
+| Version | Reporting guidance |
 | --- | --- |
-| 0.3 development | Breaking managed-state cutover; not a published release or certification; report against the exact public-development commit |
-| 0.2.x | Latest immutable published release; explicit `migrate-0.2` is required before using0.3 |
-| 0.1.x | Historical unsupported configuration/authentication schema |
+| [Latest stable release](https://github.com/ressl/ferriprint/releases/latest) | Reference for fixes. [0.3.0](https://github.com/ressl/ferriprint/releases/tag/v0.3.0) was published on 28 October 2026. |
+| `public-development` | Include the exact commit ID. A branch build can differ from a published release. |
+| 0.2.x | Previous release line. An explicit `migrate-0.2` step is required before using 0.3. |
+| 0.1.x | Historical, unsupported configuration and authentication schema. |
 
 Ferriprint is not a certified printing product. See the compatibility matrix and
 license warranty terms rather than interpreting a test result as certification.

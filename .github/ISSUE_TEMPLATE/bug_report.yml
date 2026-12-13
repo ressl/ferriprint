@@ -1,0 +1,33 @@
+name: Bug report
+description: Describe a problem with printing, queue setup or the administration interface.
+body:
+- type: markdown
+  attributes:
+    value: This issue is public. English and German are welcome. Use fictional queue names. Omit print data, job titles, driver packages,
+      internal addresses and credentials. For a confidential report, follow the [security policy](https://github.com/ressl/ferriprint/security/policy).
+- type: input
+  id: version
+  attributes:
+    label: Versions and environment
+    description: Give the Ferriprint version or commit, operating system, CUPS and client versions if known.
+  validations:
+    required: true
+- type: textarea
+  id: observed
+  attributes:
+    label: What happened?
+    description: Describe the unexpected behavior and what you expected instead.
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: How can someone check it?
+    description: List the steps using a small, fictional example. Skip any step that would require sharing private material.
+  validations:
+    required: true
+- type: textarea
+  id: context
+  attributes:
+    label: Other observations
+    description: When did this last work? Include a short redacted message if it helps.
