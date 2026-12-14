@@ -85,3 +85,23 @@ jobs:
       - name: Scan reachable history without exposing findings
         run: |
           docker run --rm --cap-drop=ALL --security-opt=no-new-privileges --mount "type=bind,src=$PWD,dst=/repo,readonly" zricethezav/gitleaks:v8.30.1@sha256:c00b6bd0aeb3071cbcb79009cb16a60dd9e0a7c60e2be9ab65d25e6bc8abbb7f detect --source /repo --redact --no-banner
+
+  required:
+    name: Required tests
+    needs: [rust, msrv, secret-scan]
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    permissions: {}
+    steps:
+      - name: Check every test job including matrix variants
+        env:
+          RESULTS: ${{ toJSON(needs) }}
+        run: |
+          python3 - <<'PYTHON'
+          import json, os
+          jobs = json.loads(os.environ["RESULTS"])
+          failed = {name: job["result"] for name, job in jobs.items() if job["result"] != "success"}
+          if failed:
+              raise SystemExit(f"Required jobs did not succeed: {failed}")
+          PYTHON
