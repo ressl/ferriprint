@@ -20,7 +20,7 @@ PAPPL and pappl-retrofit are design references only; no code from them is bundle
 | [anstyle-parse](https://crates.io/crates/anstyle-parse/1.0.0) | 1.0.0 | MIT OR Apache-2.0 |
 | [anstyle-query](https://crates.io/crates/anstyle-query/1.1.5) | 1.1.5 | MIT OR Apache-2.0 |
 | [anstyle-wincon](https://crates.io/crates/anstyle-wincon/3.0.11) | 3.0.11 | MIT OR Apache-2.0 |
-| [anyhow](https://crates.io/crates/anyhow/1.0.104) | 1.0.104 | MIT OR Apache-2.0 |
+| [anyhow](https://crates.io/crates/anyhow/1.0.105) | 1.0.105 | MIT OR Apache-2.0 |
 | [arc-swap](https://crates.io/crates/arc-swap/1.9.3) | 1.9.3 | MIT OR Apache-2.0 |
 | [argon2](https://crates.io/crates/argon2/0.5.3) | 0.5.3 | MIT OR Apache-2.0 |
 | [async-broadcast](https://crates.io/crates/async-broadcast/0.7.2) | 0.7.2 | MIT OR Apache-2.0 |
@@ -38,14 +38,14 @@ PAPPL and pappl-retrofit are design references only; no code from them is bundle
 | [blake2](https://crates.io/crates/blake2/0.10.6) | 0.10.6 | MIT OR Apache-2.0 |
 | [block-buffer](https://crates.io/crates/block-buffer/0.10.4) | 0.10.4 | MIT OR Apache-2.0 |
 | [bumpalo](https://crates.io/crates/bumpalo/3.20.3) | 3.20.3 | MIT OR Apache-2.0 |
-| [bytes](https://crates.io/crates/bytes/1.12.1) | 1.12.1 | MIT |
+| [bytes](https://crates.io/crates/bytes/1.12.2) | 1.12.2 | MIT |
 | [cc](https://crates.io/crates/cc/1.10.0) | 1.10.0 | MIT OR Apache-2.0 |
 | [cfg-if](https://crates.io/crates/cfg-if/1.0.5) | 1.0.5 | MIT OR Apache-2.0 |
 | [cfg_aliases](https://crates.io/crates/cfg_aliases/0.2.2) | 0.2.2 | MIT |
 | [chacha20](https://crates.io/crates/chacha20/0.10.2) | 0.10.2 | MIT OR Apache-2.0 |
-| [clap](https://crates.io/crates/clap/4.6.7) | 4.6.7 | MIT OR Apache-2.0 |
-| [clap_builder](https://crates.io/crates/clap_builder/4.6.7) | 4.6.7 | MIT OR Apache-2.0 |
-| [clap_derive](https://crates.io/crates/clap_derive/4.6.7) | 4.6.7 | MIT OR Apache-2.0 |
+| [clap](https://crates.io/crates/clap/4.6.10) | 4.6.10 | MIT OR Apache-2.0 |
+| [clap_builder](https://crates.io/crates/clap_builder/4.6.10) | 4.6.10 | MIT OR Apache-2.0 |
+| [clap_derive](https://crates.io/crates/clap_derive/4.6.9) | 4.6.9 | MIT OR Apache-2.0 |
 | [clap_lex](https://crates.io/crates/clap_lex/1.1.1) | 1.1.1 | MIT OR Apache-2.0 |
 | [colorchoice](https://crates.io/crates/colorchoice/1.0.5) | 1.0.5 | MIT OR Apache-2.0 |
 | [core-foundation](https://crates.io/crates/core-foundation/0.10.1) | 0.10.1 | MIT OR Apache-2.0 |
@@ -71,10 +71,10 @@ PAPPL and pappl-retrofit are design references only; no code from them is bundle
 | [fastrand](https://crates.io/crates/fastrand/2.5.0) | 2.5.0 | Apache-2.0 OR MIT |
 | [filetime](https://crates.io/crates/filetime/0.2.29) | 0.2.29 | MIT/Apache-2.0 |
 | [find-msvc-tools](https://crates.io/crates/find-msvc-tools/0.1.15) | 0.1.15 | MIT OR Apache-2.0 |
-| [flate2](https://crates.io/crates/flate2/1.1.10) | 1.1.10 | MIT OR Apache-2.0 |
+| [flate2](https://crates.io/crates/flate2/1.1.11) | 1.1.11 | MIT OR Apache-2.0 |
 | [fnv](https://crates.io/crates/fnv/1.0.7) | 1.0.7 | Apache-2.0 / MIT |
 | [foldhash](https://crates.io/crates/foldhash/0.1.5) | 0.1.5 | Zlib |
-| [form_urlencoded](https://crates.io/crates/form_urlencoded/1.2.2) | 1.2.2 | MIT OR Apache-2.0 |
+| [form_urlencoded](https://crates.io/crates/form_urlencoded/1.2.3) | 1.2.3 | MIT OR Apache-2.0 |
 | [fs-err](https://crates.io/crates/fs-err/3.3.2) | 3.3.2 | MIT OR Apache-2.0 |
 | [fs2](https://crates.io/crates/fs2/0.4.3) | 0.4.3 | MIT/Apache-2.0 |
 | [futures-channel](https://crates.io/crates/futures-channel/0.3.34) | 0.3.34 | MIT OR Apache-2.0 |
@@ -113,7 +113,7 @@ PAPPL and pappl-retrofit are design references only; no code from them is bundle
 | [idna](https://crates.io/crates/idna/1.1.0) | 1.1.0 | MIT OR Apache-2.0 |
 | [idna_adapter](https://crates.io/crates/idna_adapter/1.2.2) | 1.2.2 | Apache-2.0 OR MIT |
 | [indexmap](https://crates.io/crates/indexmap/2.14.2) | 2.14.2 | Apache-2.0 OR MIT |
-| [ipnet](https://crates.io/crates/ipnet/2.12.2) | 2.12.2 | MIT OR Apache-2.0 |
+| [ipnet](https://crates.io/crates/ipnet/2.12.3) | 2.12.3 | MIT OR Apache-2.0 |
 | [ipp](https://crates.io/crates/ipp/8.0.0) | 8.0.0 | MIT/Apache-2.0 |
 | [is_terminal_polyfill](https://crates.io/crates/is_terminal_polyfill/1.70.2) | 1.70.2 | MIT OR Apache-2.0 |
 | [itoa](https://crates.io/crates/itoa/1.0.18) | 1.0.18 | MIT OR Apache-2.0 |
@@ -167,7 +167,7 @@ PAPPL and pappl-retrofit are design references only; no code from them is bundle
 | [regex-syntax](https://crates.io/crates/regex-syntax/0.8.11) | 0.8.11 | MIT OR Apache-2.0 |
 | [reqwest](https://crates.io/crates/reqwest/0.12.28) | 0.12.28 | MIT OR Apache-2.0 |
 | [ring](https://crates.io/crates/ring/0.17.14) | 0.17.14 | Apache-2.0 AND ISC |
-| [rpassword](https://crates.io/crates/rpassword/7.5.4) | 7.5.4 | Apache-2.0 |
+| [rpassword](https://crates.io/crates/rpassword/7.5.5) | 7.5.5 | Apache-2.0 |
 | [rtoolbox](https://crates.io/crates/rtoolbox/0.0.6) | 0.0.6 | Apache-2.0 |
 | [rusqlite](https://crates.io/crates/rusqlite/0.37.0) | 0.37.0 | MIT |
 | [rustc-hash](https://crates.io/crates/rustc-hash/2.1.3) | 2.1.3 | Apache-2.0 OR MIT |
@@ -183,10 +183,10 @@ PAPPL and pappl-retrofit are design references only; no code from them is bundle
 | [scopeguard](https://crates.io/crates/scopeguard/1.2.0) | 1.2.0 | MIT OR Apache-2.0 |
 | [security-framework](https://crates.io/crates/security-framework/3.7.0) | 3.7.0 | MIT OR Apache-2.0 |
 | [security-framework-sys](https://crates.io/crates/security-framework-sys/2.17.0) | 2.17.0 | MIT OR Apache-2.0 |
-| [serde](https://crates.io/crates/serde/1.0.229) | 1.0.229 | MIT OR Apache-2.0 |
-| [serde_core](https://crates.io/crates/serde_core/1.0.229) | 1.0.229 | MIT OR Apache-2.0 |
-| [serde_derive](https://crates.io/crates/serde_derive/1.0.229) | 1.0.229 | MIT OR Apache-2.0 |
-| [serde_json](https://crates.io/crates/serde_json/1.0.154) | 1.0.154 | MIT OR Apache-2.0 |
+| [serde](https://crates.io/crates/serde/1.0.230) | 1.0.230 | MIT OR Apache-2.0 |
+| [serde_core](https://crates.io/crates/serde_core/1.0.230) | 1.0.230 | MIT OR Apache-2.0 |
+| [serde_derive](https://crates.io/crates/serde_derive/1.0.230) | 1.0.230 | MIT OR Apache-2.0 |
+| [serde_json](https://crates.io/crates/serde_json/1.0.157) | 1.0.157 | MIT OR Apache-2.0 |
 | [serde_path_to_error](https://crates.io/crates/serde_path_to_error/0.1.20) | 0.1.20 | MIT OR Apache-2.0 |
 | [serde_repr](https://crates.io/crates/serde_repr/0.1.21) | 0.1.21 | MIT OR Apache-2.0 |
 | [serde_spanned](https://crates.io/crates/serde_spanned/1.1.2) | 1.1.2 | MIT OR Apache-2.0 |
@@ -203,7 +203,7 @@ PAPPL and pappl-retrofit are design references only; no code from them is bundle
 | [strsim](https://crates.io/crates/strsim/0.11.1) | 0.11.1 | MIT |
 | [subtle](https://crates.io/crates/subtle/2.6.1) | 2.6.1 | BSD-3-Clause |
 | [syn](https://crates.io/crates/syn/2.0.119) | 2.0.119 | MIT OR Apache-2.0 |
-| [syn](https://crates.io/crates/syn/3.0.9) | 3.0.9 | MIT OR Apache-2.0 |
+| [syn](https://crates.io/crates/syn/3.0.10) | 3.0.10 | MIT OR Apache-2.0 |
 | [sync_wrapper](https://crates.io/crates/sync_wrapper/1.0.2) | 1.0.2 | Apache-2.0 |
 | [synstructure](https://crates.io/crates/synstructure/0.14.0) | 0.14.0 | MIT |
 | [tar](https://crates.io/crates/tar/0.4.46) | 0.4.46 | MIT OR Apache-2.0 |
@@ -240,7 +240,7 @@ PAPPL and pappl-retrofit are design references only; no code from them is bundle
 | [uds_windows](https://crates.io/crates/uds_windows/1.2.1) | 1.2.1 | MIT |
 | [unicode-ident](https://crates.io/crates/unicode-ident/1.0.27) | 1.0.27 | (MIT OR Apache-2.0) AND Unicode-3.0 |
 | [untrusted](https://crates.io/crates/untrusted/0.9.0) | 0.9.0 | ISC |
-| [url](https://crates.io/crates/url/2.5.8) | 2.5.8 | MIT OR Apache-2.0 |
+| [url](https://crates.io/crates/url/2.5.9) | 2.5.9 | MIT OR Apache-2.0 |
 | [utf8_iter](https://crates.io/crates/utf8_iter/1.0.4) | 1.0.4 | Apache-2.0 OR MIT |
 | [utf8parse](https://crates.io/crates/utf8parse/0.2.2) | 0.2.2 | Apache-2.0 OR MIT |
 | [uuid](https://crates.io/crates/uuid/1.26.1) | 1.26.1 | Apache-2.0 OR MIT |
@@ -285,7 +285,7 @@ PAPPL and pappl-retrofit are design references only; no code from them is bundle
 | [zcheapstr](https://crates.io/crates/zcheapstr/1.1.0) | 1.1.0 | MIT |
 | [zerofrom](https://crates.io/crates/zerofrom/0.1.8) | 0.1.8 | Unicode-3.0 |
 | [zerofrom-derive](https://crates.io/crates/zerofrom-derive/0.1.8) | 0.1.8 | Unicode-3.0 |
-| [zeroize](https://crates.io/crates/zeroize/1.9.1) | 1.9.1 | Apache-2.0 OR MIT |
+| [zeroize](https://crates.io/crates/zeroize/1.9.2) | 1.9.2 | Apache-2.0 OR MIT |
 | [zerotrie](https://crates.io/crates/zerotrie/0.2.5) | 0.2.5 | Unicode-3.0 |
 | [zerovec](https://crates.io/crates/zerovec/0.11.9) | 0.11.9 | Unicode-3.0 |
 | [zerovec-derive](https://crates.io/crates/zerovec-derive/0.11.7) | 0.11.7 | Unicode-3.0 |
@@ -860,7 +860,7 @@ Identical to `anstream 1.0.0 / LICENSE-APACHE` above; not repeated.
 
 Identical to `anstream 1.0.0 / LICENSE-MIT` above; not repeated.
 
-### anyhow 1.0.104
+### anyhow 1.0.105
 
 #### `LICENSE-APACHE`
 
@@ -1986,7 +1986,7 @@ DEALINGS IN THE SOFTWARE.
 
 #### `LICENSE-APACHE`
 
-Identical to `anyhow 1.0.104 / LICENSE-APACHE` above; not repeated.
+Identical to `anyhow 1.0.105 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
@@ -2426,7 +2426,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### bytes 1.12.1
+### bytes 1.12.2
 
 #### `LICENSE`
 
@@ -2587,7 +2587,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### clap 4.6.7
+### clap 4.6.10
 
 #### `LICENSE-APACHE`
 
@@ -2799,21 +2799,21 @@ DEALINGS IN THE SOFTWARE.
 
 Identical to `anstream 1.0.0 / LICENSE-MIT` above; not repeated.
 
-### clap_builder 4.6.7
+### clap_builder 4.6.10
 
 #### `LICENSE-APACHE`
 
-Identical to `clap 4.6.7 / LICENSE-APACHE` above; not repeated.
+Identical to `clap 4.6.10 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
 Identical to `anstream 1.0.0 / LICENSE-MIT` above; not repeated.
 
-### clap_derive 4.6.7
+### clap_derive 4.6.9
 
 #### `LICENSE-APACHE`
 
-Identical to `clap 4.6.7 / LICENSE-APACHE` above; not repeated.
+Identical to `clap 4.6.10 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
@@ -2823,7 +2823,7 @@ Identical to `anstream 1.0.0 / LICENSE-MIT` above; not repeated.
 
 #### `LICENSE-APACHE`
 
-Identical to `clap 4.6.7 / LICENSE-APACHE` above; not repeated.
+Identical to `clap 4.6.10 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
@@ -3771,7 +3771,7 @@ Identical to `arc-swap 1.9.3 / LICENSE-APACHE` above; not repeated.
 
 Identical to `cc 1.10.0 / LICENSE-MIT` above; not repeated.
 
-### flate2 1.1.10
+### flate2 1.1.11
 
 #### `LICENSE-APACHE`
 
@@ -3869,7 +3869,7 @@ the following restrictions:
 3. This notice may not be removed or altered from any source distribution.
 ````
 
-### form_urlencoded 1.2.2
+### form_urlencoded 1.2.3
 
 #### `LICENSE-APACHE`
 
@@ -5780,7 +5780,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ````
 
-### ipnet 2.12.2
+### ipnet 2.12.3
 
 #### `LICENSE-APACHE`
 
@@ -6031,7 +6031,7 @@ Identical to `anstream 1.0.0 / LICENSE-MIT` above; not repeated.
 
 #### `LICENSE-APACHE`
 
-Identical to `anyhow 1.0.104 / LICENSE-APACHE` above; not repeated.
+Identical to `anyhow 1.0.105 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
@@ -6061,7 +6061,7 @@ Identical to `adler2 2.0.1 / LICENSE-MIT` above; not repeated.
 
 #### `LICENSE-APACHE`
 
-Identical to `anyhow 1.0.104 / LICENSE-APACHE` above; not repeated.
+Identical to `anyhow 1.0.105 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
@@ -7678,7 +7678,7 @@ Identical to `adler2 2.0.1 / LICENSE-MIT` above; not repeated.
 
 #### `LICENSE-APACHE`
 
-Identical to `anyhow 1.0.104 / LICENSE-APACHE` above; not repeated.
+Identical to `anyhow 1.0.105 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
@@ -7928,7 +7928,7 @@ Identical to `quinn 0.11.12 / LICENSE-MIT` above; not repeated.
 
 #### `LICENSE-APACHE`
 
-Identical to `anyhow 1.0.104 / LICENSE-APACHE` above; not repeated.
+Identical to `anyhow 1.0.105 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
@@ -9368,7 +9368,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ````
 
-### rpassword 7.5.4
+### rpassword 7.5.5
 
 #### `LICENSE-APACHE`
 
@@ -9555,7 +9555,7 @@ limitations under the License.
 
 #### `LICENSE-APACHE`
 
-Identical to `rpassword 7.5.4 / LICENSE-APACHE` above; not repeated.
+Identical to `rpassword 7.5.5 / LICENSE-APACHE` above; not repeated.
 
 ### rusqlite 0.37.0
 
@@ -10136,7 +10136,7 @@ third-party/chromium/LICENSE.
 
 #### `LICENSE-APACHE`
 
-Identical to `anyhow 1.0.104 / LICENSE-APACHE` above; not repeated.
+Identical to `anyhow 1.0.105 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
@@ -10146,7 +10146,7 @@ Identical to `adler2 2.0.1 / LICENSE-MIT` above; not repeated.
 
 #### `LICENSE-APACHE`
 
-Identical to `anyhow 1.0.104 / LICENSE-APACHE` above; not repeated.
+Identical to `anyhow 1.0.105 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-BOOST`
 
@@ -10267,41 +10267,41 @@ Identical to `arc-swap 1.9.3 / LICENSE-APACHE` above; not repeated.
 
 Identical to `security-framework 3.7.0 / LICENSE-MIT` above; not repeated.
 
-### serde 1.0.229
+### serde 1.0.230
 
 #### `LICENSE-APACHE`
 
-Identical to `anyhow 1.0.104 / LICENSE-APACHE` above; not repeated.
+Identical to `anyhow 1.0.105 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
 Identical to `adler2 2.0.1 / LICENSE-MIT` above; not repeated.
 
-### serde_core 1.0.229
+### serde_core 1.0.230
 
 #### `LICENSE-APACHE`
 
-Identical to `anyhow 1.0.104 / LICENSE-APACHE` above; not repeated.
+Identical to `anyhow 1.0.105 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
 Identical to `adler2 2.0.1 / LICENSE-MIT` above; not repeated.
 
-### serde_derive 1.0.229
+### serde_derive 1.0.230
 
 #### `LICENSE-APACHE`
 
-Identical to `anyhow 1.0.104 / LICENSE-APACHE` above; not repeated.
+Identical to `anyhow 1.0.105 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
 Identical to `adler2 2.0.1 / LICENSE-MIT` above; not repeated.
 
-### serde_json 1.0.154
+### serde_json 1.0.157
 
 #### `LICENSE-APACHE`
 
-Identical to `anyhow 1.0.104 / LICENSE-APACHE` above; not repeated.
+Identical to `anyhow 1.0.105 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
@@ -10311,7 +10311,7 @@ Identical to `adler2 2.0.1 / LICENSE-MIT` above; not repeated.
 
 #### `LICENSE-APACHE`
 
-Identical to `anyhow 1.0.104 / LICENSE-APACHE` above; not repeated.
+Identical to `anyhow 1.0.105 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
@@ -10321,7 +10321,7 @@ Identical to `adler2 2.0.1 / LICENSE-MIT` above; not repeated.
 
 #### `LICENSE-APACHE`
 
-Identical to `anyhow 1.0.104 / LICENSE-APACHE` above; not repeated.
+Identical to `anyhow 1.0.105 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
@@ -10331,7 +10331,7 @@ Identical to `adler2 2.0.1 / LICENSE-MIT` above; not repeated.
 
 #### `LICENSE-APACHE`
 
-Identical to `clap 4.6.7 / LICENSE-APACHE` above; not repeated.
+Identical to `clap 4.6.10 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
@@ -10341,7 +10341,7 @@ Identical to `anstream 1.0.0 / LICENSE-MIT` above; not repeated.
 
 #### `LICENSE-APACHE`
 
-Identical to `anyhow 1.0.104 / LICENSE-APACHE` above; not repeated.
+Identical to `anyhow 1.0.105 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
@@ -10760,17 +10760,17 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 #### `LICENSE-APACHE`
 
-Identical to `anyhow 1.0.104 / LICENSE-APACHE` above; not repeated.
+Identical to `anyhow 1.0.105 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
 Identical to `adler2 2.0.1 / LICENSE-MIT` above; not repeated.
 
-### syn 3.0.9
+### syn 3.0.10
 
 #### `LICENSE-APACHE`
 
-Identical to `anyhow 1.0.104 / LICENSE-APACHE` above; not repeated.
+Identical to `anyhow 1.0.105 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
@@ -10872,7 +10872,7 @@ DEALINGS IN THE SOFTWARE.
 
 #### `LICENSE-APACHE`
 
-Identical to `anyhow 1.0.104 / LICENSE-APACHE` above; not repeated.
+Identical to `anyhow 1.0.105 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
@@ -10882,7 +10882,7 @@ Identical to `adler2 2.0.1 / LICENSE-MIT` above; not repeated.
 
 #### `LICENSE-APACHE`
 
-Identical to `anyhow 1.0.104 / LICENSE-APACHE` above; not repeated.
+Identical to `anyhow 1.0.105 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
@@ -11301,7 +11301,7 @@ Identical to `anstream 1.0.0 / LICENSE-MIT` above; not repeated.
 
 #### `LICENSE-APACHE`
 
-Identical to `clap 4.6.7 / LICENSE-APACHE` above; not repeated.
+Identical to `clap 4.6.10 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
@@ -11311,7 +11311,7 @@ Identical to `anstream 1.0.0 / LICENSE-MIT` above; not repeated.
 
 #### `LICENSE-APACHE`
 
-Identical to `clap 4.6.7 / LICENSE-APACHE` above; not repeated.
+Identical to `clap 4.6.10 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
@@ -11321,7 +11321,7 @@ Identical to `anstream 1.0.0 / LICENSE-MIT` above; not repeated.
 
 #### `LICENSE-APACHE`
 
-Identical to `clap 4.6.7 / LICENSE-APACHE` above; not repeated.
+Identical to `clap 4.6.10 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
@@ -11331,7 +11331,7 @@ Identical to `anstream 1.0.0 / LICENSE-MIT` above; not repeated.
 
 #### `LICENSE-APACHE`
 
-Identical to `clap 4.6.7 / LICENSE-APACHE` above; not repeated.
+Identical to `clap 4.6.10 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
@@ -11800,7 +11800,7 @@ SOFTWARE.
 
 #### `LICENSE-APACHE`
 
-Identical to `anyhow 1.0.104 / LICENSE-APACHE` above; not repeated.
+Identical to `anyhow 1.0.105 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
@@ -11870,7 +11870,7 @@ authorization of the copyright holder.
 // OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ````
 
-### url 2.5.8
+### url 2.5.9
 
 #### `LICENSE-APACHE`
 
@@ -11967,7 +11967,7 @@ DEALINGS IN THE SOFTWARE.
 
 #### `LICENSE-APACHE`
 
-Identical to `anyhow 1.0.104 / LICENSE-APACHE` above; not repeated.
+Identical to `anyhow 1.0.105 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
@@ -12413,7 +12413,7 @@ Identical to `cc 1.10.0 / LICENSE-MIT` above; not repeated.
 
 #### `LICENSE-APACHE`
 
-Identical to `anyhow 1.0.104 / LICENSE-APACHE` above; not repeated.
+Identical to `anyhow 1.0.105 / LICENSE-APACHE` above; not repeated.
 
 #### `LICENSE-MIT`
 
@@ -13437,7 +13437,7 @@ Identical to `icu_collections 2.4.0 / LICENSE` above; not repeated.
 
 Identical to `icu_collections 2.4.0 / LICENSE` above; not repeated.
 
-### zeroize 1.9.1
+### zeroize 1.9.2
 
 #### `LICENSE-APACHE`
 
