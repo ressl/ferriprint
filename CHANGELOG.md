@@ -6,11 +6,16 @@ All notable changes to Ferriprint are documented in this file. The format follow
 
 ## [Unreleased]
 
+### Project maintenance
+
+- Add a walkthrough, documentation checks and an automatically refreshed index for agents.
+- Prepare signed checksums and a software inventory for future releases.
+
 ### Documentation
 
-- Refresh the published0.3.0 provenance, dated native-client observations and
+- Refresh the published 0.3.0 provenance, dated native-client observations and
   remaining physical-device/measurement prerequisites. Documentation-only
-  descendants do not change the0.3.0 source/tag/assets or create a new release.
+  descendants do not change the 0.3.0 source/tag/assets or create a new release.
 
 ## [0.3.0] - 2026-10-28
 

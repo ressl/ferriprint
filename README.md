@@ -16,6 +16,8 @@ CUPS and the installed driver still render the job.
 
 [Agent guide](https://github.com/ressl/ferriprint/blob/public-development/AGENTS.md) · [Documentation index](https://ressl.github.io/ferriprint/llms.txt)
 
+**Pre-1.0** · [Changelog](CHANGELOG.md) · [Releases](https://github.com/ressl/ferriprint/releases) · [Checks](https://github.com/ressl/ferriprint/actions/workflows/project.yml)
+
 **Release 0.3.0** is available for Linux amd64 and arm64 as tar archives and
 Debian packages. It adds named recipes, user and printer permissions, a
 webhook outbox and browser setup for existing queues. See the
@@ -28,6 +30,10 @@ before starting 0.3. Keep the previous state until you have verified the new set
 Ferriprint is written in Rust, licensed under AGPL-3.0-only and distributed
 without proprietary drivers or PPDs. It has no certification from Apple,
 printer vendors or IPP certification programs.
+
+## Check a queue before printing
+
+Find your distribution and CPU architecture in the [compatibility matrix](docs/compatibility.md). With a working CUPS queue, use the [nonprinting checks](docs/nonprinting-acceptance.md) to inspect the capabilities a client sees before sending a physical job.
 
 ## What the 0.2 baseline covers
 

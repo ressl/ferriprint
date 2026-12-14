@@ -24,7 +24,7 @@ jobs:
             rust_image: rust:1.99.1-bookworm@sha256:32f7944ed00949c44d3944a0a852b3e5ea862a610a38b43ac92a33aa87256b75
     runs-on: ${{ matrix.runner }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           fetch-depth: 0
       - name: Require a version tag matching Cargo.toml
@@ -38,7 +38,7 @@ jobs:
         run: scripts/exercise-linux-package.sh debian:bookworm-slim@sha256:7ff6ba31527b9e336162fa061746c366c4b2032f4d2cff2078bea43f78efe3f8 "linux/${{ matrix.architecture }}" "$RUNNER_TEMP/assets" "$RUNNER_TEMP/build"
       - name: Exercise Ubuntu 26.04 package install and removal
         run: scripts/exercise-linux-package.sh ubuntu:26.04@sha256:19fcd1bf268f02b60aca3bd30bd8a6d9a11759a430e32921833e65f16d87348a "linux/${{ matrix.architecture }}" "$RUNNER_TEMP/assets" "$RUNNER_TEMP/build"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: versioned-linux-${{ matrix.architecture }}
           path: ${{ runner.temp }}/assets/*
@@ -48,17 +48,29 @@ jobs:
     runs-on: ubuntu-24.04
     permissions:
       contents: write
+      attestations: write
+      id-token: write
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
         with:
           pattern: versioned-linux-*
           path: incoming
       - name: Require byte-identical common source and SPDX
         run: python3 scripts/merge-linux-release.py incoming/versioned-linux-amd64 incoming/versioned-linux-arm64 assets
+      - name: Sign the verified checksum set
+        id: sign
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4.2.2
+        with:
+          subject-path: assets/SHA256SUMS
+          create-storage-record: false
+      - name: Bundle the signed attestation
+        env:
+          BUNDLE: ${{ steps.sign.outputs.bundle-path }}
+        run: cp "$BUNDLE" assets/provenance.jsonl
       - name: Publish only after all quality and install gates
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
-          gh release create "$GITHUB_REF_NAME" assets/* --verify-tag --title "Ferriprint $GITHUB_REF_NAME" --notes 'Native Linux amd64 and arm64 tar and Debian/Ubuntu packages; byte-identical matching embedded source and locked-dependency SPDX, architecture-specific pinned-input manifests and one SHA-256 checksum set. Both architectures require actual Debian/Ubuntu package and service-user tar/runtime nonprinting-receiver gates. Native CUPS queue/driver remains required. No service auto-start, queue configuration or hardware certification claim. See the compatibility and installation guides in the tagged source.'
+          gh release create "$GITHUB_REF_NAME" assets/* --verify-tag --generate-notes --title "Ferriprint $GITHUB_REF_NAME" --notes 'Native Linux amd64 and arm64 tar and Debian/Ubuntu packages; byte-identical matching embedded source and locked-dependency SPDX, architecture-specific pinned-input manifests and one SHA-256 checksum set. Both architectures require actual Debian/Ubuntu package and service-user tar/runtime nonprinting-receiver gates. Native CUPS queue/driver remains required. No service auto-start, queue configuration or hardware certification claim. See the compatibility and installation guides in the tagged source.'

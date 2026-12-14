@@ -56,6 +56,8 @@ fn main() -> io::Result<()> {
         "README.md",
         "AGENTS.md",
         "llms.txt",
+        ".github/CODEOWNERS",
+        "docs/social-preview.png",
         "LICENSE",
         "COPYING",
         "NOTICE",
